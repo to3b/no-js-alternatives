@@ -46,15 +46,13 @@ These projects are plausible additions, but should not return to the main list u
 | --- | --- | --- |
 | [ProxiTok](https://github.com/pablouser1/ProxiTok) | TikTok | Confirm that all core browsing paths still work with JavaScript disabled and check current instance health. |
 | [Rimgo](https://codeberg.org/video-prize-ranch/rimgo) | Imgur | Confirm current maintenance status and test representative public instances without JavaScript. |
-| [Scribe](https://sr.ht/~edwardloveall/scribe/) | Medium | Confirm current maintenance status, article compatibility, and public instance availability. |
-| [SimplyTranslate](https://git.sr.ht/~metalune/simplytranslate_web) | Translation services | Confirm the maintained upstream repository and test translation flows without JavaScript. |
-| [Wikiless](https://codeberg.org/orenom/wikiless) | Wikipedia | Confirm current maintenance status and working public instances. |
 
 ## Retired or excluded
 
 - [Whoogle Search](https://github.com/benbusby/whoogle-search) — **Retired.** Upstream announced its final release on 14 April 2026 after Google blocking made its normal approach unreliable.
 - [Piped](https://github.com/TeamPiped/Piped) — **Excluded from the strict list.** It is a privacy-friendly YouTube frontend, but its standard web client is JavaScript-based.
 - Teddit — **Not currently recommended.** Redlib is the better-maintained Reddit entry; Teddit can return after a fresh maintenance and functionality review.
+- Scribe, SimplyTranslate, and Wikiless — **Removed from review.** Their previously listed source repository URLs returned 404 responses during the July 2026 audit. They can return when a maintained canonical source is identified and tested.
 - Empty headings for Facebook, Instagram, LinkedIn, Spotify, Twitch, Discord, and similar services were removed. Projects should be added when a verified alternative exists rather than keeping permanent placeholders.
 
 ## Inclusion criteria
