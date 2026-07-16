@@ -20,7 +20,7 @@ A proposed project should have:
 Add one project per pull request where practical. Use this format:
 
 ```markdown
-- [Project](https://source.example/project) — One-sentence description. **No JS** · **Active** · [Public instances](https://example.com/instances) · Self-hostable
+- [Project](SOURCE_REPOSITORY_URL) — One-sentence description. **No JS** · **Active** · [Public instances](PUBLIC_INSTANCES_URL) · Self-hostable
 ```
 
 Include the following in the pull-request description:
