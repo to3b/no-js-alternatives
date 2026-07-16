@@ -16,14 +16,19 @@ jobs:
   links:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
+      - name: Fetch Markdown files
+        run: |
+          curl --fail --silent --show-error --location \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/README.md" \
+            --output README.md
+          curl --fail --silent --show-error --location \
+            "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/CONTRIBUTING.md" \
+            --output CONTRIBUTING.md
 
       - name: Check Markdown links
         uses: lycheeverse/lychee-action@v2
         with:
           args: >-
-            --verbose
             --no-progress
             --accept 200,206,429
             README.md CONTRIBUTING.md
